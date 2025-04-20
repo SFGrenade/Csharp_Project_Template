@@ -1,13 +1,13 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
     <PropertyGroup>
         <TargetFramework>net472</TargetFramework>
-        <Product>Name</Product>
-        <RootNamespace>Name</RootNamespace>
-        <AssemblyName>Name</AssemblyName>
-        <AssemblyTitle>Name</AssemblyTitle>
+        <Product>CustomProjectName</Product>
+        <RootNamespace>CustomProjectName</RootNamespace>
+        <AssemblyName>CustomProjectName</AssemblyName>
+        <AssemblyTitle>CustomProjectName</AssemblyTitle>
         <Description>A Mod Library</Description>
         <Copyright>Copyright © SFGrenade 2025</Copyright>
-        <AssemblyVersion>1.5.11.2</AssemblyVersion>
+        <AssemblyVersion>1.5.0.0</AssemblyVersion>
         <FileVersion>$(AssemblyVersion)</FileVersion>
         <ImplicitUsings>false</ImplicitUsings>
         <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
@@ -15,8 +15,8 @@
         <LangVersion>latest</LangVersion>
         <PathMap>$(MSBuildProjectDirectory)=source</PathMap>
         <AssemblyOriginatorKeyFile>../sgKey.snk</AssemblyOriginatorKeyFile>
-        <HollowKnightRefs />
-        <ExportDir />
+        <HollowKnightRefs>../HkRefs</HollowKnightRefs>
+        <ExportDir>bin/Publish</ExportDir>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
     </PropertyGroup>
     <Import Project="LocalOverrides.targets" Condition="Exists('LocalOverrides.targets')" />
@@ -33,6 +33,7 @@
         <Folder Include="test" />
         <None Include=".gitignore" />
         <None Include="LICENSE" />
+        <None Include="ModDependencies.txt" />
         <None Include="README.md" />
     </ItemGroup>
 </Project>
