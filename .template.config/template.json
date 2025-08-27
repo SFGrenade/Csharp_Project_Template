@@ -2,7 +2,7 @@
     "author": "SFGrenade",
     "name": "Hollow Knight Mod",
     "description": "A project for creating a mod for the game Hollow Knight.",
-    "identity": "SFGrenade.HKMod.1.0",
+    "identity": "SFGrenade.HKMod.1.1",
     "shortName": "hkmod",
     "tags": {
         "language": "C#",
