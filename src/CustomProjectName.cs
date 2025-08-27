@@ -1,9 +1,13 @@
+using Modding;
+using System.Collections.Generic;
+using UnityEngine;
+
 namespace CustomProjectName;
 
 /// <summary>
 /// Base class.
 /// </summary>
-public class CustomProjectName : Modding.Mod
+public class CustomProjectName : Mod
 {
     /// <summary>
     /// Constructor.
